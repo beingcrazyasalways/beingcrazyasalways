@@ -1,7 +1,10 @@
-# 💫 About Me:
-🔭 I’m currently working on CHRONOSOPY, a human-AI replication project blending voice, facial features, and personality analysis. I'm also building an e-commerce platform for VIDYUT ENTERPRISES that offers BLDC fans, RO systems, and electrical services.<br><br>👯 I’m looking to collaborate on cybersecurity projects, AI-driven experiences, or full-stack web apps (especially in the e-commerce, animation, or gaming domains).<br><br>🤝 I’m looking for help with enhancing Japanese language proficiency (JLPT N3 goals) and deepening my skills in game development and animation workflows.<br><br>🌱 I’m currently learning Japanese (for work/study in Japan 🇯🇵), advanced cybersecurity tools, and web technologies for scalable apps.<br><br>💬 Ask me about AI-human interaction systems, cybersecurity, or building from scratch as a solo dev.<br><br>⚡ Fun fact: I dream of blending anime-style storytelling with AI & immersive tech to build next-gen interfaces—and yes, I will code it myself if needed 😉
-
-
+Hii I'm Suryansh Thakur
+About me:
+🔭 Working on CHRONOSOPY – a human-AI replication project, and building an e-commerce platform for VIDYUT ENTERPRISES (BLDC fans, RO systems, electrical services).
+👯 Open to collab on cybersecurity, AI-driven apps, and full-stack projects (especially in e-commerce, animation & gaming).
+🤝 Seeking help with JLPT N3 and leveling up in game dev & animation.
+🌱 Learning Japanese, advanced cybersecurity, and scalable web tech.
+💬 Ask me about AI-human interaction, cybersecurity, or solo dev builds.
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/shivstaysilent/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/http://linkedin.com/in/suryansh-thakur-08a07a36b/) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/https://www.pinterest.com/suryansh1811work/) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/https://stackoverflow.com/users/30769297/suryansh) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:suryanshwork1811@gmail.com) 
 
