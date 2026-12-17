@@ -45,3 +45,11 @@ B.Tech in Computer Science & Engineering (Cyber Security), Lovely Professional U
 - Email: suryanshthakurwk@gmail.com
 
 *Open to tech roles in Delhi NCR (Noida · Gurgaon · Delhi) across front-end/web development, AI automation, SEO/GEO, cybersecurity/SOC and technical support. Available to join within 15 days.*
+
+
+## 🤖 Shiv AI — the Virtual Suryansh
+
+**[Shiv AI](https://github.com/beingcrazyasalways/shiv-ai)** is my animated virtual twin: a GIF-sprite character that answers questions about my skills, projects and availability in my own recorded voice (English / Japanese), with lip-sync, gestures and a hiring flow.
+
+- ▶️ **Live app:** https://beingcrazyasalways.github.io/Suryansh-Portfolio/shiv.html
+- 💻 **Repository:** https://github.com/beingcrazyasalways/shiv-ai
