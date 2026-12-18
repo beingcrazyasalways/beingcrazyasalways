@@ -2,7 +2,7 @@
 
 **Web Developer · AI Automation & SEO/GEO · Cyber Security**
 
-B.Tech in Computer Science & Engineering (Cyber Security), Lovely Professional University (2026, CGPA 7.67/10), based in Delhi NCR, India. I build websites, AI-assisted tools and search-ready content — and I prove it with live, clickable work, not screenshots.
+B.Tech in Computer Science & Engineering (Cyber Security), Lovely Professiona  (2026, CGPA 7.67/10), based in DelhR, India. I build websites AI-assisted tools and search-ready content — and I prove it with live, clickable work, not screenshots.
 
 ## 📊 Impact at a glance
 
