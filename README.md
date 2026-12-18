@@ -8,61 +8,47 @@ B.Tech in Computer Science & Engineering (Cyber Security), Lovely Professional U
 
 - **60%+ sales conversion** in my first month in tech support operations
 - **100% CSAT** maintained while handling CRM-based data & cloud queries
-- **Google Cybersecurity Professional Certificate** (Jan 2026) — completed, 98.75% final grade
+- **Google Cybersecurity Professional Certificate** (Jan 2026)
 - Led **sales & marketing** for LPU's Division of Youth Capital; managed marketing & website at Vidyut Technology
 
 ## 🚀 Featured projects
 
-- [Shiv AI](https://github.com/beingcrazyasalways/shiv-ai) — Virtual Suryansh: a conversational AI that answers questions about my work, with voice, a knowledge graph, and a test suite.
-- [Builder's Atlas](https://github.com/beingcrazyasalways/builders-atlas) — AI-personalised study platform for JEE/NEET aspirants (gamified XP, spaced repetition, Gemini-powered).
-- [ASN Finserv](https://github.com/beingcrazyasalways/asn-finserv) — live client project: loan consultancy site with eligibility calculator, lead capture, and SEO/GEO.
-- [SEO Analyzer](https://github.com/beingcrazyasalways/seo-analyzer) — checks title, meta, headings, alt text, links, and content score, with exportable reports.
-- [Suryansh-Portfolio](https://github.com/beingcrazyasalways/Suryansh-Portfolio) — this site: multilingual (EN/JA), accessible, and AI-search ready.
-- [ECHO](https://github.com/beingcrazyasalways/echo) — cybersecurity coursework: CTF-style challenges and incident-response playbooks.
-- [PaisaPath](https://github.com/beingcrazyasalways/paisapath) — an Android expense tracker built in Kotlin (offline-first).
+- **[Shiv AI — the Virtual Suryansh](https://beingcrazyasalways.github.io/Suryansh-Portfolio/shiv.html)** — my animated AI twin that answers interview-style questions about my work in English and Japanese, with voice replies and a 60+ check test suite. The whole thing runs on vanilla JS with no build step.
+- **[The Builder's Atlas](https://builders-atlas.vercel.app)** — an AI-personalised study platform for JEE/NEET aspirants with gamified XP, spaced repetition, and a Gemini-powered tutor.
+- **ASN Finserv — client work:** a 15-page bilingual (EN/JA) loan-consultancy website with an eligibility calculator, lead capture, and full SEO/GEO. [Case study](https://beingcrazyasalways.github.io/Suryansh-Portfolio/#projects)
+- **[ECHO AI](https://github.com/beingcrazyasalways/ECHO)** — an AI-driven cybersecurity system: threat detection, SOC monitoring, and automated incident response.
+- **[SEO + GEO Audit Toolkit](https://github.com/beingcrazyasalways/seo-geo-audit-toolkit)** — audits titles, meta, headings, alt text, and structured data; outputs a scored report with fixes.
+- **[Phishing Awareness Trainer](https://github.com/beingcrazyasalways/phishing-awareness-trainer)** — interactive training that teaches users to spot phishing emails and links.
+- **[SOC Log Triage](https://github.com/beingcrazyasalways/soc-log-triage)** — a log-analysis tool that flags suspicious activity and prioritises alerts for review.
 
 ## 🧰 What I work with
 
 **Web:** HTML5 · CSS3 · JavaScript · WordPress · SEO/GEO · Responsive UI
-**AI & search:** AI automation · prompt engineering · SEO/GEO · Google AI Overviews optimisation
-**Security:** network security · penetration testing · OWASP Top 10 · Kali Linux · Wireshark
-**Data & tools:** Python · SQL · Git & GitHub · CRM systems · data analysis
-**Languages:** English · Hindi · Japanese (learning)
+**AI & Automation:** ECHO AI · Workflow automation · Prompt engineering · AI search (GEO)
+**Cyber Security:** Network security · Incident response · Phishing awareness · SOC basics
+**Programming:** Python · Java · C++
+**Support & Tools:** CRM platforms · Git · Technical support · Customer success
 
 ## 💼 Experience
 
-**Tech Support Executive, Kochar Tech** *(Aug 2026 – Present)*
-- Provided technical support for digital products; ran an SEO audit, built a landing page, and optimised content to improve search visibility and lead generation.
-
-**BPO Executive — Tech Support & Sales, Teleperformance (DIBS)** *(Jun 2025 – Oct 2025)*
-- Delivered technical support and issue resolution for CRM & cloud products with 100% CSAT.
-- Drove 60%+ sales conversion through consultative upselling.
-
-**Marketing & Website Manager, Vidyut Technology** *(2024 – 2025)*
-- Managed marketing and the company website for an electrical and automation firm.
-
-**Sales & Marketing Lead, Division of Youth Capital, LPU** *(2023 – 2025)*
-- Led sales and marketing for LPU's student-run organisation.
-
-**Freelance Developer & Consultant** *(2022 – Present)*
-- Built SEO-ready web apps and AI automations for small businesses
-- Ran vulnerability assessments and delivered security hardening
-- Created content strategies for AI search (GEO) and Google AI Overviews
+- **Tech Support Executive** — Kochar Tech (Aug 2026 – Present): digital-product support, SEO audit, landing-page build, and content optimisation to improve search visibility and lead generation.
+- **WordPress / Web & Security Developer** — Freelance (2022 – Present): SEO-ready websites, AI automations, and security hardening for small businesses.
+- **Head of Sales & Marketing** — Division of Youth Capital, LPU (2023 – 2025): led sales and marketing for LPU's student-run organisation.
+- **Marketing & Website Manager** — Vidyut Technology (2024 – 2025): marketing and website for an electrical and automation firm.
 
 ## 🎓 Education & certifications
 
-**B.Tech, Computer Science & Engineering (Cyber Security)** — Lovely Professional University *(2023 – 2026)* · CGPA 7.67/10
-
+- B.Tech CSE (Cyber Security), Lovely Professional University (2023–2026) · CGPA 7.67/10
 - Google Cybersecurity Professional Certificate — completed, 98.75% final grade
 
-## 🌱 Now
+## 🌱 Now (Dec 2026)
 
+- Contributing in public: repo upgrades and documentation
 - Open to tech roles in Delhi NCR (Noida · Gurgaon · Delhi)
-- Building in public: AI automation, SEO/GEO, and security
-- Open to freelance web projects and collaborations
+- Available to join within 15 days
 
 ## 📫 Connect with me
 
-- **Portfolio:** https://beingcrazyasalways.github.io/Suryansh-Portfolio/
-- **LinkedIn:** https://www.linkedin.com/in/suryanshthakur1811
-- **Email:** suryanshthakurwk@gmail.com
+- Portfolio: [beingcrazyasalways.github.io/Suryansh-Portfolio](https://beingcrazyasalways.github.io/Suryansh-Portfolio/)
+- LinkedIn: [linkedin.com/in/suryanshthakur1811](https://www.linkedin.com/in/suryanshthakur1811)
+- Email: suryanshthakurwk@gmail.com
