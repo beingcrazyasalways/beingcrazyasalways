@@ -1,6 +1,6 @@
 # Suryansh Thakur
 
-**Co-founder, Sahavia · AI Automation · Web · Cyber Security**
+I build AI automation, websites and security tooling for small businesses — co-founder at Sahavia, Delhi.
 
 I build complete growth systems for small businesses — and I prove it with
 live, clickable work, not screenshots. B.Tech in Computer Science &
@@ -118,3 +118,7 @@ Nmap · Wireshark · Metasploit · Kali Linux
 *Open to tech roles (front-end/web, AI automation, cyber security/SOC) in
 Delhi NCR and remote, and to Japan-based tech roles. Available to join
 within 15 days.*
+
+## Recent activity
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
