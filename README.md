@@ -2,29 +2,36 @@
 
 **Web Developer · AI Automation & SEO/GEO · Cyber Security**
 
-B.Tech in Computer Science & Engineering (Cyber Security), Lovely Professional University (2026, CGPA 7.67/10), based in Delhi, India. I build websites AI-assisted tools and search-ready content — and I prove it with live, clickable work, not screenshots.
+B.Tech in Computer Science & Engineering (Cyber Security), Lovely Professional University (2026, CGPA 7.67/10), based in Delhi, India. I build websites, AI-assisted tools and search-ready content — and I prove it with live, clickable work, not screenshots.
 
 ## 📊 Impact at a glance
 
 - **60%+ sales conversion** in my first month in tech support operations
 - **100% CSAT** maintained while handling CRM-based data & cloud queries
-- **18% lower support costs** after I led a shift to open-source, cloud-based tools
-- **Top 25% CTF ranking** in a cybersecurity competition
+- **Google Cybersecurity Professional Certificate** — completed, 98.75% final grade
+- Led sales team to beat targets by **2–3 sales/day** through mentorship & process improvement
 
-## 🚀 Live work
+## 🚀 Featured projects
 
-- **Portfolio** — [beingcrazyasalways.github.io/Suryansh-Portfolio](https://beingcrazyasalways.github.io/Suryansh-Portfolio/) — multilingual (EN/JA), accessibility-tuned, and AI-search ready
-- **Shiv AI assistant** — chat with an AI version of me right on the portfolio (see `shiv.html`)
-- **Live projects & case studies** — see the **Projects** section of my portfolio for current builds and outcomes
+- **Shiv AI — Virtual Suryansh** · [live demo](https://beingcrazyasalways.github.io/Suryansh-Portfolio/shiv.html) — a bilingual (EN/JA) AI assistant that answers interview-style questions about my work, with a knowledge graph, voice replies, and a 60+ check test suite. Built with vanilla JS, no build step.
+- **Builder's Atlas** · [live demo](https://builders-atlas.vercel.app/) — a 3D, AI-personalised study platform for JEE/NEET aspirants, with an XP progression system, spaced-repetition flashcards, and a Gemini-powered tutor.
+- **ASN Finserv** — a live client project: a loan consultancy website with a bilingual interface, an eligibility calculator, lead capture, and full SEO/GEO (AI search) optimisation. Full case study in my portfolio.
+- **ECHO** — a security project: CTF-style challenges and incident-response playbooks from my cybersecurity coursework.
 
-## 🧰 Skills
+## 🧰 What I work with
 
-`HTML` `CSS` `JavaScript` `Python` `React` `Tailwind CSS` `Git & GitHub` `SEO / GEO` `AI Automation` `Prompt Engineering` `Data Analysis` `CRM` `Network Security` `Pen Testing` `OWASP Top 10` `Kali Linux` `Wireshark` `SQL` `Technical Support` `Sales`
+- **Web:** HTML5 · CSS3 · JavaScript (ES6+) · React · Tailwind CSS · Node.js
+- **AI & search:** AI automation · prompt engineering · SEO/GEO · Google AI Overviews optimisation
+- **Security:** network security · penetration testing · OWASP Top 10 · Kali Linux · Wireshark
+- **Data & tools:** Python · SQL · Git & GitHub · CRM systems · data analysis
 
 ## 💼 Experience
 
-**BPO Executive — Tech Support & Sales, Teleperformance (DIBS)** *(Jun 2025 – Dec 2025)*
+**BPO Executive — Tech Support & Sales, Kochar Tech** *(Oct 2025 – Dec 2025)*
 - Delivered technical support and issue resolution for CRM & cloud products with 100% CSAT
+- Led sales team to beat targets by 2–3 sales/day through mentorship & process improvement
+
+**BPO Executive — Tech Support & Sales, Teleperformance (DIBS)** *(Jun 2025 – Oct 2025)*
 - Drove 60%+ sales conversion through consultative upselling
 - Cut support costs 18% by leading migration to open-source, cloud-based tools
 
@@ -33,18 +40,20 @@ B.Tech in Computer Science & Engineering (Cyber Security), Lovely Professional U
 - Ran vulnerability assessments and delivered security hardening
 - Created content strategies for AI search (GEO) and Google AI Overviews
 
-## 🎓 Education
+## 🎓 Education & certifications
 
 **B.Tech, Computer Science & Engineering (Cyber Security)** — Lovely Professional University *(2023 – 2026)* · CGPA 7.67/10
 
-## 🌱 Now
+- Google Cybersecurity Professional Certificate — completed, 98.75% final grade
+
+## 🌱 Now (Dec 2026)
 
 - Open to tech roles in Delhi NCR (Noida · Gurgaon · Delhi)
 - Building in public: AI automation, SEO/GEO, and security
 - Open to freelance web projects and collaborations
 
-## 📫 Reach me
+## 📫 Connect with me
 
 - **Portfolio:** https://beingcrazyasalways.github.io/Suryansh-Portfolio/
 - **LinkedIn:** https://www.linkedin.com/in/suryansh-thakur-st
-- **Email:** s.suryanshthakur@gmail.com
+- **Email:** suryanshthakurwk@gmail.com
