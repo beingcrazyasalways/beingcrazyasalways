@@ -1,54 +1,120 @@
-# Hi, I'm Suryansh Thakur 👋
+# Suryansh Thakur
 
-**Web Developer · AI Automation & SEO/GEO · Cyber Security**
+**Co-founder, Sahavia · AI Automation · Web · Cyber Security**
 
-B.Tech in Computer Science & Engineering (Cyber Security), Lovely Professional University (2026, CGPA 7.67/10), based in Delhi, India. I build websites, AI-assisted tools and search-ready content — and I prove it with live, clickable work, not screenshots.
+I build complete growth systems for small businesses — and I prove it with
+live, clickable work, not screenshots. B.Tech in Computer Science &
+Engineering (Cyber Security), Lovely Professional University (2026),
+based in Delhi, India.
 
-## 📊 Impact at a glance
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live-00C07A?style=flat-square)](https://beingcrazyasalways.github.io/Suryansh-Portfolio/) [![Sahavia](https://img.shields.io/badge/Sahavia-Live-05302B?style=flat-square)](https://sahavia-website.vercel.app) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square)](https://www.linkedin.com/in/suryanshthakur1811)
 
-- **60%+ sales conversion** in my first month in tech support operations
-- **100% CSAT** maintained while handling CRM-based data & cloud queries
+## Sahavia — the complete growth partner for small businesses
+
+**Sahavia** is the startup I co-founded: one team that runs a business's
+entire customer system, A to Z — tech and non-tech — so owners never miss a
+customer and never juggle five vendors. *Pick one service, a bundle, or the
+complete package.*
+
+- **Build** — AI-powered websites, e-commerce stores, management systems
+  (bookings, billing, CRM, orders), brand & design
+- **Automate** — AI front desk on WhatsApp/calls/web, chatbots, AI calling,
+  workflows, automation schedules (order & delivery updates, reminders,
+  follow-ups). Our AI always identifies itself; a human is one tap away
+- **Grow** — marketing, sales systems, social media management (Instagram
+  handling, reel shoots, content), reviews, video, consultancy
+
+**Segment systems:** clinics & coaching get management systems · hotels get
+menu + booking + customer management · clothing stores get an online store ·
+e-commerce gets AI automation schedules for orders and delivery status.
+
+Demo first, pay later — we show the system working on your business before
+you commit. Pricing is confirmed in a free consultation, in writing.
+
+🌐 [sahavia-website.vercel.app](https://sahavia-website.vercel.app) ·
+💼 [LinkedIn](https://www.linkedin.com/company/sahaviahq) ·
+📸 [@sahaviahq](https://www.instagram.com/sahaviahq/)
+
+*We grow together. Aapka business, hamari zimmedari.*
+
+## Flagship projects — all live, all clickable
+
+| Project | What it is | Live |
+|---|---|---|
+| **[Shiv AI](https://github.com/beingcrazyasalways/shiv-ai)** | My animated virtual twin — answers questions about my work in English/Japanese, in my own recorded voice, with lip-sync and gestures | [Open](https://beingcrazyasalways.github.io/Suryansh-Portfolio/shiv.html) |
+| **[The Builder's Atlas](https://github.com/beingcrazyasalways/Suryansh-Portfolio)** | Playable portfolio: 3D project globe ("Real Work, In Orbit"), 10 live workshops, bilingual EN/JA, dual themes | [Visit](https://beingcrazyasalways.github.io/Suryansh-Portfolio/) |
+| **[ECHO AI](https://github.com/beingcrazyasalways/echo-ai-assistant)** | AI-style work assistant: task capture, smart categorisation, realistic day planning (B.Tech capstone concept, working demo) | [Demo](https://beingcrazyasalways.github.io/echo-ai-assistant/) |
+| **[AI Workflow Automation](https://github.com/beingcrazyasalways/ai-workflow-automation)** | Visual automation builder: step library, templates, run simulation, time-saved estimator | [Demo](https://beingcrazyasalways.github.io/ai-workflow-automation/) |
+| **[AI Support Copilot](https://github.com/beingcrazyasalways/ai-support-copilot)** | Support-reply copilot: intent detection, sentiment scoring, reply variants in English & Japanese | [Demo](https://beingcrazyasalways.github.io/ai-support-copilot/) |
+| **[SEO + GEO Audit Toolkit](https://github.com/beingcrazyasalways/seo-geo-audit-toolkit)** | In-browser audit scoring pages for classic SEO and AI-answer (GEO) readiness, with fix recommendations | [Demo](https://beingcrazyasalways.github.io/seo-geo-audit-toolkit/) |
+| **[SOC Log Triage](https://github.com/beingcrazyasalways/soc-log-triage)** | Security-operations console: transparent severity scoring, guarded triage workflow, analyst queue stats | [Demo](https://beingcrazyasalways.github.io/soc-log-triage/) |
+| **[Phishing Awareness Trainer](https://github.com/beingcrazyasalways/phishing-awareness-trainer)** | Spot-the-red-flags simulator with per-category scoring | [Demo](https://beingcrazyasalways.github.io/phishing-awareness-trainer/) |
+| **[CRM Pipeline Dashboard](https://github.com/beingcrazyasalways/crm-pipeline-dashboard)** | Sales pipeline with stage-probability weighted forecasting and win-rate analytics | [Demo](https://beingcrazyasalways.github.io/crm-pipeline-dashboard/) |
+| **[Campaign ROI Calculator](https://github.com/beingcrazyasalways/campaign-roi-calculator)** | Per-channel projections, break-even analysis, ROAS-based budget allocation in INR | [Demo](https://beingcrazyasalways.github.io/campaign-roi-calculator/) |
+| **[Social Media Planner](https://github.com/beingcrazyasalways/social-media-planner)** | Content calendar with pillars, per-platform limits and validation — bilingual EN/JA | [Demo](https://beingcrazyasalways.github.io/social-media-planner/) |
+| **[Atlas Runner 3D](https://github.com/beingcrazyasalways/atlas-runner)** | Three.js endless runner: seeded tracks, fairness-audited obstacles, mountain elevation zones | [Play](https://beingcrazyasalways.github.io/atlas-runner/) |
+
+Every demo is honest about what it is: front-end simulations with sample
+data are labelled as such in their READMEs — the engineering (state
+machines, scoring, i18n, accessibility) is real, working code.
+
+**Client work:** ASN Finserv — a 15-page finance & loans website with EMI
+calculator, eligibility checker, booking flow and admin panel.
+[Live site](https://asn-finserv-website.vercel.app)
+
+## Impact at a glance
+
+- **60%+ conversion** in my first month in tech-support operations at
+  Kochar Tech, Gurugram; **100% CSAT** on CRM-based data & cloud queries
 - **Google Cybersecurity Professional Certificate** (Jan 2026)
-- Led **sales & marketing** for LPU's Division of Youth Capital; managed marketing & website at Vidyut Technology
+- Led sales & marketing for LPU's Division of Youth Capital; managed
+  marketing & website at Vidyut Technology
+- 12 public flagship repositories — MIT-licensed, screenshot-documented,
+  with engineering notes and live demos
 
-## 🚀 Featured projects
+## What I work with
 
-- **[Shiv AI — the Virtual Suryansh](https://beingcrazyasalways.github.io/Suryansh-Portfolio/shiv.html)** — my animated AI twin that answers interview-style questions about my work in English and Japanese, with voice replies and a 60+ check test suite. The whole thing runs on vanilla JS with no build step.
-- **[The Builder's Atlas](https://builders-atlas.vercel.app)** — an AI-personalised study platform for JEE/NEET aspirants with gamified XP, spaced repetition, and a Gemini-powered tutor.
-- **ASN Finserv — client work:** a 15-page bilingual (EN/JA) loan-consultancy website with an eligibility calculator, lead capture, and full SEO/GEO. [Case study](https://beingcrazyasalways.github.io/Suryansh-Portfolio/#projects)
-- **[ECHO AI](https://github.com/beingcrazyasalways/ECHO)** — an AI-driven cybersecurity system: threat detection, SOC monitoring, and automated incident response.
-- **[SEO + GEO Audit Toolkit](https://github.com/beingcrazyasalways/seo-geo-audit-toolkit)** — audits titles, meta, headings, alt text, and structured data; outputs a scored report with fixes.
-- **[Phishing Awareness Trainer](https://github.com/beingcrazyasalways/phishing-awareness-trainer)** — interactive training that teaches users to spot phishing emails and links.
-- **[SOC Log Triage](https://github.com/beingcrazyasalways/soc-log-triage)** — a log-analysis tool that flags suspicious activity and prioritises alerts for review.
+**Web:** HTML5 · CSS3 · JavaScript · Next.js · WordPress · Three.js/GSAP ·
+SEO/GEO · Responsive & accessible UI
+**AI & Automation:** chatbots & AI front desks · workflow automation ·
+prompt engineering · AI-assisted support systems · WhatsApp automation
+**Cyber Security:** network security · incident response · SOC triage ·
+Nmap · Wireshark · Metasploit · Kali Linux
+**Programming:** Python · Java · C++ · JavaScript
+**Tools:** Git/GitHub · CRM platforms · Linux · Vercel
 
-## 🧰 What I work with
+## Currently building
 
-**Web:** HTML5 · CSS3 · JavaScript · WordPress · SEO/GEO · Responsive UI
-**AI & Automation:** ECHO AI · Workflow automation · Prompt engineering · AI search (GEO)
-**Cyber Security:** Network security · Incident response · Phishing awareness · SOC basics
-**Programming:** Python · Java · C++
-**Support & Tools:** CRM platforms · Git · Technical support · Customer success
+- **Sahavia** — segment systems for clinics, hotels, retail and e-commerce
+  (management systems, booking + customer management, online stores,
+  automation schedules), demo-first for Delhi NCR SMBs
+- **Shiv AI** — bilingual virtual twin with a verified-facts knowledge base
+  and a hiring flow
+- Open-source contributions in public (OWASP Cheat Sheets, MDN Japanese docs)
 
-## 💼 Experience
+## Experience
 
-- **Tech Support Executive** — Kochar Tech (Aug 2026 – Present): digital-product support, SEO audit, landing-page build, and content optimisation to improve search visibility and lead generation.
-- **WordPress / Web & Security Developer** — Freelance (2022 – Present): SEO-ready websites, AI automations, and security hardening for small businesses.
-- **Head of Sales & Marketing** — Division of Youth Capital, LPU (2023 – 2025): led sales and marketing for LPU's student-run organisation.
-- **Marketing & Website Manager** — Vidyut Technology (2024 – 2025): marketing and website for an electrical and automation firm.
+- **Co-founder** — Sahavia, Delhi NCR (Dec 2026 – Present)
+- **Tech Specialist** — Kochar Tech, Gurugram (Aug 2026 – Present)
+- **WordPress / Web & Security Developer** — Self-employed (Nov 2025 – Present)
+- **Head of Sales & Marketing** — Division of Youth Capital, LPU (2023 – 2026)
+- **Marketing & Website Manager** — Vidyut Technology (2024 – 2025)
 
-## 🎓 Education & certifications
+## Education & certifications
 
-- B.Tech CSE (Cyber Security), Lovely Professional University (2023–2026) · CGPA 7.67/10
-- Google Cybersecurity Professional Certificate — completed, 98.75% final grade
+- B.Tech CSE (Cyber Security), Lovely Professional University — 2022–2026,
+  CGPA 7.67/10
+- Google Cybersecurity Professional Certificate · HubSpot Introduction to
+  Sales · Google Digital Garage (Digital Marketing) · WordPress Certified
+  Developer · NPTEL Social Networks · Coursera DSA · CipherSchool C++ with DSA
 
-## 🌱 Now (Dec 2026)
-
-- Contributing in public: repo upgrades and documentation
-- Open to tech roles in Delhi NCR (Noida · Gurgaon · Delhi)
-- Available to join within 15 days
-
-## 📫 Connect with me
+## Connect
 
 - Portfolio: [beingcrazyasalways.github.io/Suryansh-Portfolio](https://beingcrazyasalways.github.io/Suryansh-Portfolio/)
+- Sahavia: [sahavia-website.vercel.app](https://sahavia-website.vercel.app)
 - LinkedIn: [linkedin.com/in/suryanshthakur1811](https://www.linkedin.com/in/suryanshthakur1811)
 - Email: suryanshthakurwk@gmail.com
+
+*Open to tech roles (front-end/web, AI automation, cyber security/SOC) in
+Delhi NCR and remote, and to Japan-based tech roles. Available to join
+within 15 days.*
