@@ -55,7 +55,7 @@ Demo first, pay later — we show the system working on your business before you
 | **[AWS Cloud Support Lab](https://github.com/beingcrazyasalways/aws-cloud-support-lab)** | Terraform three-tier lab blueprint (VPC, ALB/ASG, private RDS, S3, CloudWatch) — lab, not production AWS | — |
 | **[Azure Cloud Support Lab](https://github.com/beingcrazyasalways/azure-cloud-support-lab)** | Bicep managed-service lab (App Service, PostgreSQL, Key Vault, Log Analytics) — lab/blueprint | — |
 | **[Cloud Incident Response Runbooks](https://github.com/beingcrazyasalways/cloud-incident-response-runbooks)** | Python incident classifier + runbooks (DNS, TLS, DB, auth, rate-limit, deploys) | — |
-| **[Cloud Support Companion App](https://github.com/beingcrazyasalways/cloud-support-companion-app)** | Mobile-first PWA for incident capture, offline drafts/queue, service worker | — |
+| **[Cloud Support Companion App](https://github.com/beingcrazyasalways/cloud-support-companion-app)** | Mobile-first PWA for incident capture, offline drafts/queue, service worker | [▶ Demo](https://beingcrazyasalways.github.io/cloud-support-companion-app/) |
 | **[SMB Cloud Ops Console](https://github.com/beingcrazyasalways/smb-cloud-ops-console)** | Full-stack Python/SQLite ops console (leads API, health endpoint, CSV export) | — |
 | **[AI Support Automation Kit](https://github.com/beingcrazyasalways/ai-support-automation-kit)** | Python AI-assisted support automation (intent/sentiment/severity, safe drafts, escalation) | — |
 
