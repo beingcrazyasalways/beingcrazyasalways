@@ -24,7 +24,7 @@ Demo first, pay later — we show the system working on your business before you
 
 ## Flagship projects — all live, all clickable
 
-23 public flagship repositories below — each with a live demo where one exists, source, tests and docs.
+29 public flagship repositories below — each with a live demo where one exists, source, tests and docs.
 
 ### AI & Assistants
 
@@ -47,6 +47,17 @@ Demo first, pay later — we show the system working on your business before you
 | **[Email Campaign Kit](https://github.com/beingcrazyasalways/email-campaign-kit)** | Responsive HTML email templates with a CSV merge renderer and validator (demo kit, synthetic data) | — |
 | **[AI Support Copilot](https://github.com/beingcrazyasalways/ai-support-copilot)** | Support-reply copilot: paste a ticket, get a drafted, tone-matched answer from your knowledge base | [▶ Demo](https://beingcrazyasalways.github.io/ai-support-copilot/) |
 | **[Social Media Planner](https://github.com/beingcrazyasalways/social-media-planner)** | Content calendar, caption drafting and posting queue for small brands | [▶ Demo](https://beingcrazyasalways.github.io/social-media-planner/) |
+
+### Cloud & Support
+
+| Project | What it does | Live |
+|---|---|---|
+| **[AWS Cloud Support Lab](https://github.com/beingcrazyasalways/aws-cloud-support-lab)** | Terraform three-tier lab blueprint (VPC, ALB/ASG, private RDS, S3, CloudWatch) — lab, not production AWS | — |
+| **[Azure Cloud Support Lab](https://github.com/beingcrazyasalways/azure-cloud-support-lab)** | Bicep managed-service lab (App Service, PostgreSQL, Key Vault, Log Analytics) — lab/blueprint | — |
+| **[Cloud Incident Response Runbooks](https://github.com/beingcrazyasalways/cloud-incident-response-runbooks)** | Python incident classifier + runbooks (DNS, TLS, DB, auth, rate-limit, deploys) | — |
+| **[Cloud Support Companion App](https://github.com/beingcrazyasalways/cloud-support-companion-app)** | Mobile-first PWA for incident capture, offline drafts/queue, service worker | — |
+| **[SMB Cloud Ops Console](https://github.com/beingcrazyasalways/smb-cloud-ops-console)** | Full-stack Python/SQLite ops console (leads API, health endpoint, CSV export) | — |
+| **[AI Support Automation Kit](https://github.com/beingcrazyasalways/ai-support-automation-kit)** | Python AI-assisted support automation (intent/sentiment/severity, safe drafts, escalation) | — |
 
 ### Security & SOC
 
