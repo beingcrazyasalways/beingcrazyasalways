@@ -97,11 +97,11 @@ B.Tech in Computer Science & Engineering (Cyber Security), Lovely Professional U
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#3](https://github.com/beingcrazyasalways/Suryansh-Portfolio/pull/3) in [beingcrazyasalways/Suryansh-Portfolio](https://github.com/beingcrazyasalways/Suryansh-Portfolio)
-2. 🎉 Merged PR [#1](https://github.com/beingcrazyasalways/wordpress-artefact/pull/1) in [beingcrazyasalways/wordpress-artefact](https://github.com/beingcrazyasalways/wordpress-artefact)
-3. 💪 Opened PR [#1](https://github.com/beingcrazyasalways/wordpress-artefact/pull/1) in [beingcrazyasalways/wordpress-artefact](https://github.com/beingcrazyasalways/wordpress-artefact)
-4. 🎉 Merged PR [#1](https://github.com/beingcrazyasalways/security-home-lab/pull/1) in [beingcrazyasalways/security-home-lab](https://github.com/beingcrazyasalways/security-home-lab)
-5. 🎉 Merged PR [#1](https://github.com/beingcrazyasalways/python-geo-checker/pull/1) in [beingcrazyasalways/python-geo-checker](https://github.com/beingcrazyasalways/python-geo-checker)
+1. 🎉 Merged PR [#3](https://github.com/beingcrazyasalways/Suryansh-Portfolio/pull/3) in [beingcrazyasalways/Suryansh-Portfolio](https://github.com/beingcrazyasalways/Suryansh-Portfolio)
+2. 💪 Opened PR [#3](https://github.com/beingcrazyasalways/Suryansh-Portfolio/pull/3) in [beingcrazyasalways/Suryansh-Portfolio](https://github.com/beingcrazyasalways/Suryansh-Portfolio)
+3. 🎉 Merged PR [#1](https://github.com/beingcrazyasalways/wordpress-artefact/pull/1) in [beingcrazyasalways/wordpress-artefact](https://github.com/beingcrazyasalways/wordpress-artefact)
+4. 💪 Opened PR [#1](https://github.com/beingcrazyasalways/wordpress-artefact/pull/1) in [beingcrazyasalways/wordpress-artefact](https://github.com/beingcrazyasalways/wordpress-artefact)
+5. 🎉 Merged PR [#1](https://github.com/beingcrazyasalways/security-home-lab/pull/1) in [beingcrazyasalways/security-home-lab](https://github.com/beingcrazyasalways/security-home-lab)
 <!--END_SECTION:activity-->
 
 ## Let's talk
