@@ -2,7 +2,7 @@
 
 I build AI automation for small businesses — chatbots, content systems, workflow automation and cloud support. Founder of **Sahavia**, a freelance AI-automation studio.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-View-2563eb?style=flat-square)](https://beingcrazyasalways.github.io/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-View-2563eb?style=flat-square)](https://suryanshthakur.is-a.dev)
 [![Sahavia](https://img.shields.io/badge/Sahavia-AI_automation_studio-22c55e?style=flat-square)](https://sahaviahq.vercel.app)
 
 ## What I do
