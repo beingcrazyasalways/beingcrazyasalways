@@ -60,3 +60,9 @@ Small, working things first — then iterate with real feedback. Documented hand
 [Portfolio](https://suryanshthakur.is-a.dev/) · [Sahavia](https://sahaviahq.vercel.app) · [LinkedIn](https://www.linkedin.com/in/suryanshthakur1811)
 
 </div>
+
+<div align="center">
+
+**Portfolio:** [suryanshthakur.is-a.dev](https://suryanshthakur.is-a.dev/) · **CV (PDF):** [Suryansh_Thakur.pdf](https://github.com/beingcrazyasalways/Suryansh-Portfolio/blob/main/Suryansh_Thakur.pdf)
+
+</div>
